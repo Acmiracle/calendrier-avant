@@ -299,15 +299,16 @@
                 </h2>
 
                 <!-- Image optionnelle (masquée automatiquement si vide ou erreur) -->
-                <div id="modal-image-wrapper" class="hidden mb-5 rounded-2xl overflow-hidden border border-dore-400/40 shadow-inner bg-creme-100">
-                    <img
-                        id="modal-image"
-                        src=""
-                        alt="Illustration de ta surprise"
-                        class="w-full h-48 sm:h-56 object-cover"
-                        onerror="this.parentElement.classList.add('hidden')"
-                    >
-                </div>
+                <!-- Image optionnelle (masquée automatiquement si vide ou erreur) -->
+            <div id="modal-image-wrapper" class="hidden mb-5 rounded-2xl overflow-hidden border border-dore-400/40 shadow-inner bg-white flex items-center justify-center p-2">
+                <img
+                    id="modal-image"
+                    src=""
+                    alt="Illustration de ta surprise"
+                    class="max-h-56 w-auto mx-auto object-contain rounded-xl"
+                    onerror="this.parentElement.classList.add('hidden')"
+                >
+            </div>
 
                 <!-- Message personnalisé -->
                 <div class="bg-creme-100/95 border border-creme-200 rounded-2xl p-4 sm:p-5 mb-6 text-left sm:text-center">
